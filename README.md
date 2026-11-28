@@ -25,8 +25,9 @@ types of articles. Reviews and News. Currently only reviews work.
 ```
 
 ### Design references
-```
+
 [Figma file](https://www.figma.com/design/8MQDtnluYtTWWEPSvbxBql/FrontEnd?node-id=0-1&t=SWKzR4FYnwjCxbgA-1)
+```
 The websites design is inspired by popular gaming review websites like:
 https://www.ign.com
 https://www.gamespot.com
