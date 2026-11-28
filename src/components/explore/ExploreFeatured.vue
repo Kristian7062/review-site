@@ -15,28 +15,28 @@ const image = articles[featuredReview].image
 <template>
    <div class="featuredWrapper"> 
         <!-- needs inline style because bg image needs url and variables are strings -->
-        <div class="featuredReview" :style="{ backgroundImage: `url(${image})` }">
+        <div class="featuredReview" :style="{ backgroundImage: `url(${image})` }" 
+        @click="$router.push('/ReviewPage/0')">
             <!-- <img :src="image" :alt="title"> -->
+            
              <div class="featuredReviewContent">
                 <h3>{{ title }}</h3>
                 <small>{{ date }}</small>
             </div>
+
         </div> 
         <div class="featuredLine"></div>
-
         <div class="latestReviews">
             <h3>Latest Reviews</h3>
             <ReviewCard :article="articles[0]" />
             <ReviewCard :article="articles[1]" />
             <ReviewCard :article="articles[2]" />
         </div>
-
     </div>
 </template>
 
 
 <style scoped>
-
     .featuredWrapper {
         display: grid;
         grid-template-columns: 1.5fr 0.01fr 1fr;
@@ -50,7 +50,8 @@ const image = articles[featuredReview].image
         color: var(--text-light);
         background-position: center;
         background-size: cover;
-        margin: 1vw;        
+        margin: 1vw;  
+        cursor: pointer;      
 
 
         display: flex;
@@ -90,4 +91,9 @@ const image = articles[featuredReview].image
         font-size: 34px;
         
         }
+
+    a{
+        color: var(--text-light);
+        text-decoration: none;
+    }
 </style>

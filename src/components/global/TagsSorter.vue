@@ -2,6 +2,7 @@
 import tags from '@/articles/tags.json'
 import { ref } from 'vue';
 
+//need to tell parent (Browse Topics) that the user changed tags
 const emit = defineEmits(['tagChange'])
 
 const selectedTag = ref(0)
@@ -12,7 +13,7 @@ function selectTag(tag){
     // console.log("selectTag.value: " + selectTag.value);
     selectedTag.value = tag.id;    
 
-    //tell parent active tag changed:
+    //tell parent active tag changed and send the tag selected:
     emit('tagChange', tag);
 }
 
@@ -33,13 +34,15 @@ function selectTag(tag){
 
 
 .tagWrapper p {
-    background-color: aliceblue;
+    background-color: var(--text-light);
     padding: 0 15px;
-
+    color: var(--color-bg);
+    cursor: pointer;
 }
 
 .tagWrapper p.active{
-    background-color: aqua;
+    background-color: var(--color-secondary);
+    color: var(--text-light);
 }
 
 .tagWrapper p:first-child{

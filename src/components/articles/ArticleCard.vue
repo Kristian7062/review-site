@@ -5,12 +5,14 @@
 </script>
 // https://www.merge-json-files.com/blog/how-to-add-an-image-in-json
 <template>
+    <RouterLink :to="{ name: 'ReviewPage', params: { id:article.id } }">
     <div class="reviewCard">
         <img :src="article.image" :alt="article.title">
         <h3>{{ article.title }}</h3>
         <small>{{ article.date }}</small>
-        <p>{{ article.content }}</p>
+        <p>{{ article.contentShort }}</p>
     </div>
+    </RouterLink>
 </template>
 
 
@@ -28,4 +30,7 @@
         width: 100%;
     }
 
+    a {
+        text-decoration: none;
+    }
 </style>

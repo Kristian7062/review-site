@@ -12,6 +12,7 @@ import HorizontalScrollArticles from './components/global/HorizontalScrollArticl
 import LatestNews from './components/explore/LatestNews.vue'
 import TagsSorter from './components/global/TagsSorter.vue'
 import BrowseTopic from './components/explore/BrowseTopic.vue'
+import UnderConstruction from './views/UnderConstruction.vue'
 
 //importing css variables, should work globaly
 import './styles/variables.css'
@@ -25,6 +26,7 @@ import Profile from './views/Profile.vue'
 import AddReview from './views/AddReview.vue'
 import ChangePassword from './views/ChangePassword.vue'
 import ChangeUsername from './views/ChangeUsername.vue'
+
 
 const router = createRouter({
     history: createWebHistory(),
@@ -41,6 +43,8 @@ const router = createRouter({
         { path: '/Profile/AddReview', name: 'AddReview', component: AddReview},
         { path: '/ChangePassword', name: 'ChangePassword', component: ChangePassword},
         { path: '/ChangeUsername', name: 'ChangeUsername', component: ChangeUsername},
+        { path: '/UnderConstruction', name: 'UnderConstruction', component: UnderConstruction},
+        // { path: '/NewsPage', name: 'NewsPage', component: NewsPage},
         { path: '/ReviewPage/:id', name:'ReviewPage', component: ReviewPage }
 
     ]

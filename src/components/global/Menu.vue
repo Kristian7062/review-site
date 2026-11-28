@@ -25,9 +25,9 @@
 
         <ul class="links">
             <li><RouterLink to="/Explore" >Explore</RouterLink></li>
-            <li><RouterLink to="/Reviews">Reviews</RouterLink></li>
-            <li><RouterLink to="/News">News</RouterLink></li>
-            <li><router-link to="/Help">Help</router-link></li>
+            <li><RouterLink to="/UnderConstruction">Reviews</RouterLink></li>
+            <li><RouterLink to="/UnderConstruction">News</RouterLink></li>
+            <li><router-link to="/UnderConstruction">Help</router-link></li>
 
         </ul>
         

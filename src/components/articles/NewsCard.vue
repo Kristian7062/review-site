@@ -13,13 +13,16 @@
 
 <template>
     <div class="newsCard-Wrapper">
+        <RouterLink to="/UnderConstruction">
         <div class="newsCard-img">
             <img :src="props.article.image" :alt="props.article.title">
         </div>
         <div class="newsCard-text">
             <h3>{{ article.title }}</h3>
-            <small>{{ article.id }}</small>
+            <small style="font-size: 1rem;">{{ article.contentShort }}</small>
+            <small style="font-style: italic;">Written by - {{ article.author }}</small>
         </div>
+        </RouterLink>
     </div>
 </template>
 

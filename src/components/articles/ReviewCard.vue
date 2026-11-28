@@ -18,7 +18,6 @@
             <div class="revCard-text">
                 <h3>{{ article.title }}</h3>
                 <small>{{ article.date }}</small>
-                <p>{{ article.content }}</p>
             </div>
         </RouterLink>
     </div>
@@ -32,10 +31,10 @@
 
 <style scoped>
     .reviewCard-Wrapper{
+        position: relative;
         border: var(--border);
         border-radius: var(--border-radious);
         overflow: hidden;
-        display: flex;
         height: 100px;
         width: 100%;
     }
@@ -54,9 +53,10 @@
     }
 
     .revCard-text{
+        position: absolute;
+        inset: 0;
+        padding-left: 13rem;
         color: var(--text-light);
-        display: flex;
-        flex-direction: column;
     }
 
 

@@ -2,12 +2,12 @@
 
 ## Project setup
 ```
-npm install
+run npm install in the terminal to install all dependencies listed in package.json
 ```
 
-### Compiles and hot-reloads for development
+### Run the dev to view the site
 ```
-npm run serve
+npm run dev  starts the development server to view the website
 ```
 
 ### Compiles and minifies for production
@@ -15,5 +15,21 @@ npm run serve
 npm run build
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Features
+```
+Browse latest game reviews,
+sort articles by device,
+
+The articles are stored in the articles folder. There are two 
+types of articles. Reviews and News. Currently only reviews work.
+```
+
+### Design references
+```
+The websites design is inspired by popular gaming review websites like:
+https://www.ign.com
+https://www.gamespot.com
+https://www.metacritic.com
+https://www.makeuseof.com
+```
+
